@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Portfolio Generator</h1>
+    <p>Create your professional portfolio with pre-designed templates!</p>
+  </header>
+  
+  <main>
+    <section class="input-section">
+      <h2>Fill Your Information</h2>
+      <form id="portfolio-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Your Name">
+        
+        <label for="profession">Profession:</label>
+        <input type="text" id="profession" placeholder="Your Profession">
+        
+        <label for="photo">Photo:</label>
+        <input type="file" id="photo" accept="image/*">
+
+        <label for="about">About Me:</label>
+        <textarea id="about" placeholder="Write a brief description about yourself"></textarea>
+        
+        <label for="education">Education Background:</label>
+        <textarea id="education" placeholder="List your educational qualifications"></textarea>
+
+        <label for="skills">Skills (comma-separated):</label>
+        <input type="text" id="skills" placeholder="E.g., JavaScript, CSS, React">
+        
+        <label for="experience">Experience:</label>
+        <textarea id="experience" placeholder="List your work experience"></textarea>
+        
+        <label for="projects">Projects:</label>
+        <textarea id="projects" placeholder="List your projects (one per line)"></textarea>
+        
+        <label for="certificates">Certificates:</label>
+        <textarea id="certificates" placeholder="List your certificates (one per line)"></textarea>
+        
+        <label for="achievements">Achievements:</label>
+        <textarea id="achievements" placeholder="List your achievements"></textarea>
+
+        <label for="template">Choose Template:</label>
+        <select id="template">
+          <option value="template1">Template 1</option>
+          <option value="template2">Template 2</option>
+        </select>
+        
+        <button type="button" id="generate-btn">Generate Portfolio</button>
+      </form>
+    </section>
+    
+    <section class="preview-section">
+      <h2>Preview</h2>
+      <iframe id="preview" src=""></iframe>
+    </section>
+    
+    <button id="download-btn">Download as PDF</button>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>
+
